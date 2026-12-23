@@ -22,8 +22,7 @@ object CloneShortcutHelper {
     const val EXTRA_TARGET_CLONE_PACKAGE = "TARGET_CLONE_PACKAGE"
     const val EXTRA_CLONE_USER_ID = "CLONE_USER_ID"
 
-    data class PinResult(val success: Boolean, val message: String)
-
+    data class PinResult(val success: Boolean, val message: String
     fun buildPinIntent(context: Context, pkg: String, uid: Int): Intent {
         return Intent(context, MainActivity::class.java).apply {
             action = Intent.ACTION_VIEW
